@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    tools:context=".AboutUsLayoutActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal">
+
+        <!-- Header -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="100dp"
+            android:background="@android:color/system_control_normal_dark"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingHorizontal="16dp"
+            tools:ignore="NewApi">
+
+            <ImageView
+                android:id="@+id/logoImage"
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:layout_marginEnd="10dp"
+                android:src="@drawable/logo_removebg_mini"
+            android:contentDescription="Logo" />
+
+            <TextView
+                android:id="@+id/titleText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="About Fontis Fine Dine"
+                android:textSize="20sp"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp"
+            android:gravity="center_horizontal">
+
+            <TextView
+                android:id="@+id/aboutDescription"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Fontis Fine Dine is your local spot for fresh, flavorful kotas and classic street food made with love. We’re passionate about delivering fast, tasty, and satisfying meals that celebrate local flavor and community spirit."
+                android:textSize="16sp"
+                android:textColor="#000000"
+                android:gravity="center"
+                android:paddingBottom="20dp" />
+
+            <TextView
+                android:id="@+id/missionText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Our mission is simple: great taste, great service, and great vibes — every single time."
+                android:textSize="15sp"
+                android:textColor="#000000"
+                android:gravity="center" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:padding="10dp"
+            tools:ignore="ExtraText">
+
+            <ImageView
+                android:id="@+id/foodImage1"
+                android:layout_width="150dp"
+                android:layout_height="158dp"
+                android:src="@drawable/food1"
+                />
+
+            <ImageView
+                android:id="@+id/foodImage2"
+                android:layout_width="150dp"
+                android:layout_height="118dp"
+                android:contentDescription="Food Image 2"
+                android:scaleType="centerCrop"
+
+                android:src="@drawable/med_chips" />
+        </LinearLayout>
+
+
+        <Button
+            android:id="@+id/backButton"
+            android:layout_width="200dp"
+            android:layout_height="wrap_content"
+            android:text="Back"
+            android:textColor="#000000"
+            android:backgroundTint="#C3C4CE"
+            android:layout_marginBottom="30dp" />
+    </LinearLayout>
+</ScrollView>
